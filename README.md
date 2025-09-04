@@ -1,0 +1,1 @@
+Este repositório reúne os desafios e exercícios feitos nas aulas de Python.
